@@ -2,15 +2,15 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.guessinggame</groupId>
-    <artifactId>NumberGuessingGame</artifactId>
+    <groupId>com.gradebook</groupId>
+    <artifactId>StudentGradebook</artifactId>
     <version>1.0-SNAPSHOT</version>
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
     </properties>
     <dependencies>
-        <!-- No external dependencies; pure Swing application -->
+        <!-- Pure Java Swing application; no external dependencies -->
     </dependencies>
     <build>
         <plugins>
