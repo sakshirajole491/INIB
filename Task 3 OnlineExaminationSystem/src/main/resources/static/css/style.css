@@ -1,0 +1,9 @@
+.bg-light { background-color: #f2f6fb !important; }
+.card { border-radius: 1rem; }
+.card-title { color: #1f2b48; }
+button.btn-primary { background-color: #1b4de4; border-color: #1b4de4; }
+button.btn-primary:hover { background-color: #163fcc; border-color: #163fcc; }
+.btn-success { background-color: #1f9d55; border-color: #1f9d55; }
+.btn-success:hover { background-color: #187a44; border-color: #187a44; }
+input.form-control { border-radius: 0.6rem; }
+.form-check-label { user-select: none; }

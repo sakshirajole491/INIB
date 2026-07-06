@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Exam Result</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+<div class="container mt-4">
+    <h3>Exam Result</h3>
+    <p>Exam: <span th:text="${session.exam.title}"></span></p>
+    <p>Score: <span th:text="${session.score}"></span> / <span th:text="${session.totalMarks}"></span></p>
+    <p>Warnings: <span th:text="${session.warnings}"></span></p>
+    <a class="btn btn-primary" th:href="@{/exams}">Back to Exams</a>
+</div>
+</body>
+</html>
